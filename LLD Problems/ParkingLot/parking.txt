@@ -1,0 +1,43 @@
+# The system should have different vehicle types 
+# Are we supporting multiple paymnet methods
+# do we have multiple floors ?
+# parking duration - tracking 
+
+Requirements 
+
+# Different vehicle types 
+# multiple payment metods 
+# parking fee calculation 
+#  Ensures smooth entry/exit with parking calculation 
+
+Key components 
+
+Entities 
+1.
+Vehicle 
+license plate 
+vehicle type 
+Factory Pattern 
+Vehicle abstract class 
+
+2.
+ParkingLotManager 
+VehicleType 
+is_occupied
+parking_slot_id
+
+3. Payment always strategy , parkingfees also strategy
+
+4. Singleton for Parking Lot 
+
+5. Observer pattern for notifications
+
+
+
+
+Parking Fee strategy - Hourly , Premium rate 
+Paymnet strategy - cash, upi , debit, credit
+
+Vehicle 
+car,  bike, 
+
