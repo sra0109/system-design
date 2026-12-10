@@ -1,3 +1,6 @@
+'''the Decorator design pattern and Python's @decorator follow the same fundamental idea: 
+wrapping something to extend its behavior without modifying its original implementation.'''
+
 class Notifier:
     def send(self, message):
         print(f"Sending basic notification: {message}")

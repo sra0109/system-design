@@ -1,5 +1,6 @@
 '''
 Facade → Simplifies interaction with multiple services.
+Provide a simplified interface to a complex subsystem.
 A Facade is a single entry point that hides the complexity of multiple classes or services behind a simple interface.
 '''
 class VulnerabilityAPI:

@@ -1,3 +1,4 @@
+# Provide a simplified interface to a complex subsystem. 
 
 class VulnerabilityAPI:
     def fetch_data(self):
